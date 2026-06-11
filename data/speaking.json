@@ -1,0 +1,236 @@
+{
+ "cueCards": [
+  {
+   "topic": "Describe a person who has influenced you.",
+   "points": "You should say: who this person is / how you know them / what they have done / and explain why they influenced you. 描述一位影响过你的人"
+  },
+  {
+   "topic": "Describe a place you would like to visit.",
+   "points": "You should say: where it is / how you know about it / what you would do there / and explain why you want to go. 描述一个你想去的地方"
+  },
+  {
+   "topic": "Describe a skill you learned recently.",
+   "points": "You should say: what the skill is / why you learned it / how you learned it / and explain how you felt. 描述你最近学的一项技能"
+  },
+  {
+   "topic": "Describe a memorable trip you took.",
+   "points": "You should say: where you went / who you went with / what you did / and explain why it was memorable. 描述一次难忘的旅行"
+  },
+  {
+   "topic": "Describe a book that impressed you.",
+   "points": "You should say: what the book is / when you read it / what it is about / and explain why it impressed you. 描述一本令你印象深刻的书"
+  },
+  {
+   "topic": "Describe a piece of technology you find useful.",
+   "points": "You should say: what it is / how you use it / how often you use it / and explain why it is useful. 描述一件有用的科技产品"
+  },
+  {
+   "topic": "Describe a time you helped someone.",
+   "points": "You should say: who you helped / what the situation was / how you helped / and explain how you felt afterwards. 描述一次你帮助别人的经历"
+  },
+  {
+   "topic": "Describe a goal you want to achieve.",
+   "points": "You should say: what the goal is / when you set it / what you are doing to achieve it / and explain why it matters to you. 描述一个你想实现的目标"
+  },
+  {
+   "topic": "Describe a traditional festival in your country.",
+   "points": "You should say: what the festival is / when it takes place / what people do / and explain why it is important. 描述你国家的一个传统节日"
+  },
+  {
+   "topic": "Describe a film you would recommend.",
+   "points": "You should say: what it is about / when you watched it / who you would recommend it to / and explain why. 描述一部你想推荐的电影"
+  },
+  {
+   "topic": "Describe a beautiful natural place you have visited.",
+   "points": "You should say: where it is / when you went / what you did there / and explain why you found it beautiful. 描述一处你去过的自然美景"
+  },
+  {
+   "topic": "Describe an important decision you made.",
+   "points": "You should say: what the decision was / when you made it / what the result was / and explain why it was important. 描述一个你做过的重要决定"
+  },
+  {
+   "topic": "Describe a hobby you enjoy.",
+   "points": "You should say: what it is / when you started / how often you do it / and explain why you enjoy it. 描述一个你喜欢的爱好"
+  },
+  {
+   "topic": "Describe a teacher who impressed you.",
+   "points": "You should say: who they were / what they taught / what made them special / and explain how they influenced you. 描述一位令你印象深刻的老师"
+  },
+  {
+   "topic": "Describe a piece of good news you received.",
+   "points": "You should say: what it was / when you received it / how you received it / and explain why it was good news. 描述一个你收到的好消息"
+  },
+  {
+   "topic": "Describe an item you bought recently.",
+   "points": "You should say: what it is / where you bought it / why you bought it / and explain whether you are satisfied with it. 描述你最近买的一件东西"
+  },
+  {
+   "topic": "Describe a city you would like to live in.",
+   "points": "You should say: where it is / what it is like / what you would do there / and explain why you want to live there. 描述一个你想居住的城市"
+  },
+  {
+   "topic": "Describe a challenge you overcame.",
+   "points": "You should say: what it was / why it was difficult / how you dealt with it / and explain what you learned. 描述一个你克服过的挑战"
+  },
+  {
+   "topic": "Describe a meal you enjoyed with others.",
+   "points": "You should say: what the occasion was / who was there / what you ate / and explain why you enjoyed it. 描述一顿与他人共享的美餐"
+  },
+  {
+   "topic": "Describe an app you use frequently.",
+   "points": "You should say: what it is / how you use it / what its functions are / and explain why you use it often. 描述一个你常用的App"
+  }
+ ],
+ "part1": [
+  {
+   "q": "Do you work or are you a student?",
+   "hint": "直接答 + 专业/工作内容 + 一句感受"
+  },
+  {
+   "q": "What do you usually do at weekends?",
+   "hint": "活动 + 和谁 + 为什么喜欢"
+  },
+  {
+   "q": "Do you prefer tea or coffee?",
+   "hint": "选择 + 习惯场景 + 小细节"
+  },
+  {
+   "q": "What kind of weather do you like?",
+   "hint": "天气 + 原因 + 该天气下做什么"
+  },
+  {
+   "q": "Do you like cooking?",
+   "hint": "Yes/No + 频率 + 拿手菜或原因"
+  },
+  {
+   "q": "How do you usually travel to work or school?",
+   "hint": "方式 + 用时 + 优缺点一句"
+  },
+  {
+   "q": "Do you enjoy reading?",
+   "hint": "Yes/No + 读什么 + 何时读"
+  },
+  {
+   "q": "What's your favourite season?",
+   "hint": "季节 + 原因 + 典型活动"
+  },
+  {
+   "q": "Do you often use social media?",
+   "hint": "频率 + 用途 + 一句评价"
+  },
+  {
+   "q": "Did you enjoy your childhood?",
+   "hint": "总体感受 + 一个具体回忆"
+  },
+  {
+   "q": "Do you live in a house or a flat?",
+   "hint": "类型 + 位置 + 最喜欢的房间"
+  },
+  {
+   "q": "What do you like about your hometown?",
+   "hint": "特点 + 原因 + 一个细节"
+  },
+  {
+   "q": "Do you prefer mornings or evenings?",
+   "hint": "选择 + 习惯 + 效率/感受"
+  },
+  {
+   "q": "How often do you do exercise?",
+   "hint": "频率 + 项目 + 感受"
+  },
+  {
+   "q": "Do you like watching films at home or in the cinema?",
+   "hint": "选择 + 对比一句 + 例子"
+  },
+  {
+   "q": "What music do you usually listen to?",
+   "hint": "类型 + 场景 + 喜欢的原因"
+  },
+  {
+   "q": "Do you often take photos?",
+   "hint": "频率 + 拍什么 + 用什么拍"
+  },
+  {
+   "q": "Is there a pet you would like to have?",
+   "hint": "Yes/No + 动物 + 原因"
+  },
+  {
+   "q": "Do you usually make plans or act spontaneously?",
+   "hint": "风格 + 例子 + 一句评价"
+  },
+  {
+   "q": "What did you do yesterday evening?",
+   "hint": "活动（过去时！）+ 和谁 + 感受"
+  },
+  {
+   "q": "Do you prefer shopping online or in shops?",
+   "hint": "选择 + 两个理由 + 让步一句"
+  },
+  {
+   "q": "How do you usually celebrate your birthday?",
+   "hint": "方式 + 和谁 + 最难忘一次"
+  },
+  {
+   "q": "Do you like rainy days?",
+   "hint": "Yes/No + 原因 + 雨天做什么"
+  },
+  {
+   "q": "What language would you like to learn besides English?",
+   "hint": "语言 + 原因 + 计划"
+  },
+  {
+   "q": "Do you spend a lot of time with your family?",
+   "hint": "频率 + 一起做什么 + 感受"
+  },
+  {
+   "q": "Do you prefer eating at home or eating out?",
+   "hint": "选择 + 原因 + 频率"
+  },
+  {
+   "q": "What websites do you visit most often?",
+   "hint": "网站 + 用途 + 频率"
+  },
+  {
+   "q": "Are you a patient person?",
+   "hint": "Yes/No + 例子 + 一句反思"
+  },
+  {
+   "q": "What outdoor activities do you enjoy?",
+   "hint": "活动 + 地点/和谁 + 原因"
+  }
+ ],
+ "part3": [
+  {
+   "q": "Why do you think some people prefer living in big cities?",
+   "hint": "为什么有些人喜欢住在大城市？→ 思路：工作机会 jobs → 教育医疗资源 facilities → 让步：但生活成本高 cost of living"
+  },
+  {
+   "q": "How has technology changed the way people communicate?",
+   "hint": "科技如何改变了沟通方式？→ 思路：即时通讯 instant messaging → 视频通话拉近距离 → 让步：面对面交流变少"
+  },
+  {
+   "q": "Do you think children today have too much homework?",
+   "hint": "如今孩子作业是否太多？→ 思路：表明立场 → 压力影响健康 → 例子：邻居小孩 → 让步：适量练习有必要"
+  },
+  {
+   "q": "Should governments spend money on space exploration?",
+   "hint": "政府该花钱探索太空吗？→ 思路：立场 → 科技回报 vs 民生优先 → 例子：卫星技术 → 让步"
+  },
+  {
+   "q": "What are the advantages and disadvantages of working from home?",
+   "hint": "在家办公的利与弊？→ 思路：省通勤、更灵活 → 例子 → 让步：同事交流减少、界限模糊"
+  },
+  {
+   "q": "How can cities solve their traffic problems?",
+   "hint": "城市如何解决交通问题？→ 思路：发展公共交通 → 限行/拥堵费 → 例子：地铁 → 让步：建设成本高"
+  },
+  {
+   "q": "Is it better for children to grow up in the city or the countryside?",
+   "hint": "城市还是乡村长大更好？→ 思路：教育资源 vs 亲近自然 → 例子 → 表明个人立场"
+  },
+  {
+   "q": "Will printed books disappear in the future?",
+   "hint": "纸质书会消失吗？→ 思路：电子书趋势 → 便利与价格 → 让步：纸书阅读体验与收藏价值难替代"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+[
+ {
+  "label": "Section 1",
+  "tag": "blue",
+  "title": "生活场景：租房咨询（填空题）",
+  "questions": [
+   {"text": "1. The apartment is located on ___ .", "ans": "King Street"},
+   {"text": "2. The monthly rent is £ ___ including water.", "ans": "650"},
+   {"text": "3. The tenant must pay a deposit of £ ___ .", "ans": "800"},
+   {"text": "4. The room is available from the ___ of September.", "ans": "15th"},
+   {"text": "5. The landlord's phone number is ___ .", "ans": "07946 233 187"}
+  ],
+  "script": "Good morning, thank you for calling Sunshine Lettings. You're asking about the two-bedroom apartment? Yes, it's still available. The apartment is located on King Street, just five minutes' walk from the city centre. The monthly rent is six hundred and fifty pounds, and that includes water, but electricity and gas are extra. Before you move in, you'll need to pay a deposit of eight hundred pounds, which is refundable when you leave. The current tenant is moving out soon, so the room is available from the fifteenth of September. If you'd like to arrange a viewing, you can call the landlord directly. His phone number is oh seven nine four six, two three three, one eight seven. He's usually free in the evenings."
+ },
+ {
+  "label": "Section 2",
+  "tag": "green",
+  "title": "校园场景：图书馆介绍（填空题）",
+  "questions": [
+   {"text": "1. The library is open until ___ p.m. on weekdays.", "ans": "10"},
+   {"text": "2. Students can borrow up to ___ books at one time.", "ans": "8"},
+   {"text": "3. Laptops can be borrowed from the ___ desk.", "ans": "service"},
+   {"text": "4. Group study rooms must be booked ___ .", "ans": "online"},
+   {"text": "5. The late return fine is ___ pence per day.", "ans": "50"}
+  ],
+  "script": "Welcome to the university library, everyone. Let me quickly explain how things work here. During term time, the library is open until ten p.m. on weekdays, and until six on weekends. With your student card, you can borrow up to eight books at one time, and most loans last three weeks. If you need a computer, laptops can be borrowed from the service desk on the ground floor — just remember to return them the same day. For group work, we have twelve study rooms on the second floor, but they're very popular, so group study rooms must be booked online, through the library website, up to a week in advance. One last thing: please return your books on time. The late return fine is fifty pence per day for each book, and you won't be able to borrow anything new until it's paid."
+ },
+ {
+  "label": "Section 4",
+  "tag": "gold",
+  "title": "学术讲座：城市绿地（填空题）",
+  "questions": [
+   {"text": "1. Urban parks can reduce summer temperatures by up to ___ degrees.", "ans": "4"},
+   {"text": "2. Green spaces encourage people to take more ___ .", "ans": "exercise"},
+   {"text": "3. Trees in cities help to improve air ___ .", "ans": "quality"},
+   {"text": "4. A study found office workers near parks reported less ___ .", "ans": "stress"},
+   {"text": "5. The speaker suggests cities should protect green areas for future ___ .", "ans": "generations"}
+  ],
+  "script": "Today I'd like to talk about the importance of green spaces in modern cities. First, let's consider temperature. Research shows that urban parks can reduce summer temperatures by up to four degrees, which is significant during heat waves. Second, health. Green spaces encourage people to take more exercise — walking, jogging, or simply spending time outdoors. In addition, trees in cities help to improve air quality by absorbing pollutants and producing oxygen. The psychological benefits are also well documented. A recent study found that office workers with a view of parks reported less stress than those facing buildings. Finally, I would argue that city planners should protect green areas not just for ourselves, but for future generations."
+ }
+]

@@ -1,0 +1,975 @@
+[
+ {
+  "cat": "edu",
+  "word": "curriculum",
+  "phon": "/kəˈrɪkjələm/",
+  "mean": "n. 课程体系",
+  "eg": "Schools should design a balanced curriculum."
+ },
+ {
+  "cat": "edu",
+  "word": "compulsory",
+  "phon": "/kəmˈpʌlsəri/",
+  "mean": "adj. 义务的，必修的",
+  "eg": "English is a compulsory subject in many countries."
+ },
+ {
+  "cat": "edu",
+  "word": "literacy",
+  "phon": "/ˈlɪtərəsi/",
+  "mean": "n. 读写能力",
+  "eg": "Adult literacy programmes benefit society."
+ },
+ {
+  "cat": "edu",
+  "word": "tuition",
+  "phon": "/tjuˈɪʃn/",
+  "mean": "n. 学费；教学",
+  "eg": "University tuition fees have risen sharply."
+ },
+ {
+  "cat": "edu",
+  "word": "scholarship",
+  "phon": "/ˈskɒləʃɪp/",
+  "mean": "n. 奖学金",
+  "eg": "She won a scholarship to study abroad."
+ },
+ {
+  "cat": "edu",
+  "word": "discipline",
+  "phon": "/ˈdɪsəplɪn/",
+  "mean": "n. 纪律；学科",
+  "eg": "Self-discipline is essential for online learners."
+ },
+ {
+  "cat": "edu",
+  "word": "motivate",
+  "phon": "/ˈməʊtɪveɪt/",
+  "mean": "v. 激励",
+  "eg": "Good teachers motivate students to explore."
+ },
+ {
+  "cat": "edu",
+  "word": "theoretical",
+  "phon": "/ˌθɪəˈretɪkl/",
+  "mean": "adj. 理论的",
+  "eg": "Courses should combine theoretical and practical training."
+ },
+ {
+  "cat": "edu",
+  "word": "acquire",
+  "phon": "/əˈkwaɪə/",
+  "mean": "v. 获得，习得",
+  "eg": "Children acquire languages faster than adults."
+ },
+ {
+  "cat": "edu",
+  "word": "assess",
+  "phon": "/əˈses/",
+  "mean": "v. 评估",
+  "eg": "Exams are not the only way to assess students."
+ },
+ {
+  "cat": "edu",
+  "word": "vocational",
+  "phon": "/vəʊˈkeɪʃənl/",
+  "mean": "adj. 职业的",
+  "eg": "Vocational training prepares students for specific jobs."
+ },
+ {
+  "cat": "edu",
+  "word": "peer",
+  "phon": "/pɪə/",
+  "mean": "n. 同龄人",
+  "eg": "Teenagers are strongly influenced by their peers."
+ },
+ {
+  "cat": "env",
+  "word": "sustainable",
+  "phon": "/səˈsteɪnəbl/",
+  "mean": "adj. 可持续的",
+  "eg": "We need sustainable sources of energy."
+ },
+ {
+  "cat": "env",
+  "word": "pollution",
+  "phon": "/pəˈluːʃn/",
+  "mean": "n. 污染",
+  "eg": "Air pollution causes serious health problems."
+ },
+ {
+  "cat": "env",
+  "word": "emission",
+  "phon": "/ɪˈmɪʃn/",
+  "mean": "n. 排放",
+  "eg": "Carbon emissions must be reduced."
+ },
+ {
+  "cat": "env",
+  "word": "conservation",
+  "phon": "/ˌkɒnsəˈveɪʃn/",
+  "mean": "n. 保护",
+  "eg": "Wildlife conservation requires global cooperation."
+ },
+ {
+  "cat": "env",
+  "word": "renewable",
+  "phon": "/rɪˈnjuːəbl/",
+  "mean": "adj. 可再生的",
+  "eg": "Solar power is a renewable energy source."
+ },
+ {
+  "cat": "env",
+  "word": "deforestation",
+  "phon": "/ˌdiːˌfɒrɪˈsteɪʃn/",
+  "mean": "n. 森林砍伐",
+  "eg": "Deforestation destroys animal habitats."
+ },
+ {
+  "cat": "env",
+  "word": "climate",
+  "phon": "/ˈklaɪmət/",
+  "mean": "n. 气候",
+  "eg": "Climate change affects every country."
+ },
+ {
+  "cat": "env",
+  "word": "ecosystem",
+  "phon": "/ˈiːkəʊsɪstəm/",
+  "mean": "n. 生态系统",
+  "eg": "Oceans form the largest ecosystem on Earth."
+ },
+ {
+  "cat": "env",
+  "word": "dispose",
+  "phon": "/dɪˈspəʊz/",
+  "mean": "v. 处理（of）",
+  "eg": "We must dispose of plastic waste properly."
+ },
+ {
+  "cat": "env",
+  "word": "contaminate",
+  "phon": "/kənˈtæmɪneɪt/",
+  "mean": "v. 污染",
+  "eg": "Chemicals can contaminate drinking water."
+ },
+ {
+  "cat": "env",
+  "word": "habitat",
+  "phon": "/ˈhæbɪtæt/",
+  "mean": "n. 栖息地",
+  "eg": "Pandas are losing their natural habitat."
+ },
+ {
+  "cat": "env",
+  "word": "scarce",
+  "phon": "/skeəs/",
+  "mean": "adj. 稀缺的",
+  "eg": "Fresh water is becoming scarce in many regions."
+ },
+ {
+  "cat": "tech",
+  "word": "innovation",
+  "phon": "/ˌɪnəˈveɪʃn/",
+  "mean": "n. 创新",
+  "eg": "Technological innovation drives economic growth."
+ },
+ {
+  "cat": "tech",
+  "word": "artificial",
+  "phon": "/ˌɑːtɪˈfɪʃl/",
+  "mean": "adj. 人工的",
+  "eg": "Artificial intelligence is transforming industries."
+ },
+ {
+  "cat": "tech",
+  "word": "automate",
+  "phon": "/ˈɔːtəmeɪt/",
+  "mean": "v. 自动化",
+  "eg": "Many factory jobs have been automated."
+ },
+ {
+  "cat": "tech",
+  "word": "digital",
+  "phon": "/ˈdɪdʒɪtl/",
+  "mean": "adj. 数字的",
+  "eg": "We live in a digital age."
+ },
+ {
+  "cat": "tech",
+  "word": "device",
+  "phon": "/dɪˈvaɪs/",
+  "mean": "n. 设备",
+  "eg": "Mobile devices have changed daily life."
+ },
+ {
+  "cat": "tech",
+  "word": "efficient",
+  "phon": "/ɪˈfɪʃnt/",
+  "mean": "adj. 高效的",
+  "eg": "New engines are more efficient than old ones."
+ },
+ {
+  "cat": "tech",
+  "word": "obsolete",
+  "phon": "/ˈɒbsəliːt/",
+  "mean": "adj. 过时的",
+  "eg": "Some skills quickly become obsolete."
+ },
+ {
+  "cat": "tech",
+  "word": "privacy",
+  "phon": "/ˈprɪvəsi/",
+  "mean": "n. 隐私",
+  "eg": "Social media raises concerns about privacy."
+ },
+ {
+  "cat": "tech",
+  "word": "access",
+  "phon": "/ˈækses/",
+  "mean": "n./v. 获取；访问",
+  "eg": "Not everyone has access to the internet."
+ },
+ {
+  "cat": "tech",
+  "word": "virtual",
+  "phon": "/ˈvɜːtʃuəl/",
+  "mean": "adj. 虚拟的",
+  "eg": "Virtual meetings save travelling time."
+ },
+ {
+  "cat": "tech",
+  "word": "breakthrough",
+  "phon": "/ˈbreɪkθruː/",
+  "mean": "n. 突破",
+  "eg": "Scientists made a breakthrough in cancer research."
+ },
+ {
+  "cat": "tech",
+  "word": "reliance",
+  "phon": "/rɪˈlaɪəns/",
+  "mean": "n. 依赖",
+  "eg": "Our reliance on smartphones keeps growing."
+ },
+ {
+  "cat": "soc",
+  "word": "community",
+  "phon": "/kəˈmjuːnəti/",
+  "mean": "n. 社区",
+  "eg": "Volunteering strengthens the local community."
+ },
+ {
+  "cat": "soc",
+  "word": "welfare",
+  "phon": "/ˈwelfeə/",
+  "mean": "n. 福利",
+  "eg": "The government should improve social welfare."
+ },
+ {
+  "cat": "soc",
+  "word": "inequality",
+  "phon": "/ˌɪnɪˈkwɒləti/",
+  "mean": "n. 不平等",
+  "eg": "Income inequality is a global issue."
+ },
+ {
+  "cat": "soc",
+  "word": "urbanisation",
+  "phon": "/ˌɜːbənaɪˈzeɪʃn/",
+  "mean": "n. 城市化",
+  "eg": "Rapid urbanisation creates housing problems."
+ },
+ {
+  "cat": "soc",
+  "word": "unemployment",
+  "phon": "/ˌʌnɪmˈplɔɪmənt/",
+  "mean": "n. 失业",
+  "eg": "Youth unemployment remains high."
+ },
+ {
+  "cat": "soc",
+  "word": "diverse",
+  "phon": "/daɪˈvɜːs/",
+  "mean": "adj. 多元的",
+  "eg": "Big cities have diverse populations."
+ },
+ {
+  "cat": "soc",
+  "word": "integrate",
+  "phon": "/ˈɪntɪɡreɪt/",
+  "mean": "v. 融入；整合",
+  "eg": "Immigrants need support to integrate into society."
+ },
+ {
+  "cat": "soc",
+  "word": "aging",
+  "phon": "/ˈeɪdʒɪŋ/",
+  "mean": "adj. 老龄化的",
+  "eg": "Japan has an aging population."
+ },
+ {
+  "cat": "soc",
+  "word": "crime",
+  "phon": "/kraɪm/",
+  "mean": "n. 犯罪",
+  "eg": "Education helps reduce crime rates."
+ },
+ {
+  "cat": "soc",
+  "word": "poverty",
+  "phon": "/ˈpɒvəti/",
+  "mean": "n. 贫困",
+  "eg": "Millions of people still live in poverty."
+ },
+ {
+  "cat": "soc",
+  "word": "consumer",
+  "phon": "/kənˈsjuːmə/",
+  "mean": "n. 消费者",
+  "eg": "Consumers prefer cheaper products."
+ },
+ {
+  "cat": "soc",
+  "word": "tradition",
+  "phon": "/trəˈdɪʃn/",
+  "mean": "n. 传统",
+  "eg": "Globalisation threatens local traditions."
+ },
+ {
+  "cat": "aca",
+  "word": "significant",
+  "phon": "/sɪɡˈnɪfɪkənt/",
+  "mean": "adj. 显著的",
+  "eg": "There was a significant increase in sales."
+ },
+ {
+  "cat": "aca",
+  "word": "approximately",
+  "phon": "/əˈprɒksɪmətli/",
+  "mean": "adv. 大约",
+  "eg": "Approximately 60% of students agreed."
+ },
+ {
+  "cat": "aca",
+  "word": "consequently",
+  "phon": "/ˈkɒnsɪkwəntli/",
+  "mean": "adv. 因此",
+  "eg": "He missed the bus; consequently, he was late."
+ },
+ {
+  "cat": "aca",
+  "word": "furthermore",
+  "phon": "/ˌfɜːðəˈmɔː/",
+  "mean": "adv. 此外",
+  "eg": "Furthermore, the plan saves money."
+ },
+ {
+  "cat": "aca",
+  "word": "nevertheless",
+  "phon": "/ˌnevəðəˈles/",
+  "mean": "adv. 然而",
+  "eg": "Nevertheless, some problems remain."
+ },
+ {
+  "cat": "aca",
+  "word": "demonstrate",
+  "phon": "/ˈdemənstreɪt/",
+  "mean": "v. 证明，展示",
+  "eg": "The data demonstrates a clear trend."
+ },
+ {
+  "cat": "aca",
+  "word": "fluctuate",
+  "phon": "/ˈflʌktʃueɪt/",
+  "mean": "v. 波动",
+  "eg": "Prices fluctuated throughout the year."
+ },
+ {
+  "cat": "aca",
+  "word": "decline",
+  "phon": "/dɪˈklaɪn/",
+  "mean": "v./n. 下降",
+  "eg": "Birth rates declined steadily after 2000."
+ },
+ {
+  "cat": "aca",
+  "word": "proportion",
+  "phon": "/prəˈpɔːʃn/",
+  "mean": "n. 比例",
+  "eg": "A large proportion of adults own cars."
+ },
+ {
+  "cat": "aca",
+  "word": "trend",
+  "phon": "/trend/",
+  "mean": "n. 趋势",
+  "eg": "The overall trend was upward."
+ },
+ {
+  "cat": "aca",
+  "word": "factor",
+  "phon": "/ˈfæktə/",
+  "mean": "n. 因素",
+  "eg": "Cost is a key factor in decisions."
+ },
+ {
+  "cat": "aca",
+  "word": "outweigh",
+  "phon": "/ˌaʊtˈweɪ/",
+  "mean": "v. 超过，比……重要",
+  "eg": "The advantages outweigh the disadvantages."
+ },
+ {
+  "cat": "edu",
+  "word": "extracurricular",
+  "phon": "/ˌekstrəkəˈrɪkjələ/",
+  "mean": "adj. 课外的",
+  "eg": "Extracurricular activities develop social skills."
+ },
+ {
+  "cat": "edu",
+  "word": "plagiarism",
+  "phon": "/ˈpleɪdʒərɪzəm/",
+  "mean": "n. 抄袭",
+  "eg": "Plagiarism is treated seriously at universities."
+ },
+ {
+  "cat": "edu",
+  "word": "enroll",
+  "phon": "/ɪnˈrəʊl/",
+  "mean": "v. 注册入学",
+  "eg": "More students enroll in online courses every year."
+ },
+ {
+  "cat": "edu",
+  "word": "mentor",
+  "phon": "/ˈmentɔː/",
+  "mean": "n. 导师",
+  "eg": "A good mentor can shape a student's career."
+ },
+ {
+  "cat": "edu",
+  "word": "intellectual",
+  "phon": "/ˌɪntəˈlektʃuəl/",
+  "mean": "adj. 智力的",
+  "eg": "Reading develops intellectual ability."
+ },
+ {
+  "cat": "edu",
+  "word": "memorise",
+  "phon": "/ˈmeməraɪz/",
+  "mean": "v. 记忆，背诵",
+  "eg": "Students should understand rather than simply memorise facts."
+ },
+ {
+  "cat": "edu",
+  "word": "graduate",
+  "phon": "/ˈɡrædʒuət/",
+  "mean": "n./v. 毕业生；毕业",
+  "eg": "Many graduates struggle to find suitable jobs."
+ },
+ {
+  "cat": "edu",
+  "word": "attendance",
+  "phon": "/əˈtendəns/",
+  "mean": "n. 出勤",
+  "eg": "Regular attendance improves academic results."
+ },
+ {
+  "cat": "env",
+  "word": "biodiversity",
+  "phon": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+  "mean": "n. 生物多样性",
+  "eg": "Rainforests are rich in biodiversity."
+ },
+ {
+  "cat": "env",
+  "word": "drought",
+  "phon": "/draʊt/",
+  "mean": "n. 干旱",
+  "eg": "The drought destroyed most of the crops."
+ },
+ {
+  "cat": "env",
+  "word": "recycle",
+  "phon": "/ˌriːˈsaɪkl/",
+  "mean": "v. 回收利用",
+  "eg": "Households are encouraged to recycle plastic and paper."
+ },
+ {
+  "cat": "env",
+  "word": "carbon footprint",
+  "phon": "/ˈkɑːbən ˈfʊtprɪnt/",
+  "mean": "n. 碳足迹",
+  "eg": "Flying less reduces your carbon footprint."
+ },
+ {
+  "cat": "env",
+  "word": "extinction",
+  "phon": "/ɪkˈstɪŋkʃn/",
+  "mean": "n. 灭绝",
+  "eg": "Many species are facing extinction."
+ },
+ {
+  "cat": "env",
+  "word": "irrigation",
+  "phon": "/ˌɪrɪˈɡeɪʃn/",
+  "mean": "n. 灌溉",
+  "eg": "Modern irrigation systems save water."
+ },
+ {
+  "cat": "env",
+  "word": "greenhouse",
+  "phon": "/ˈɡriːnhaʊs/",
+  "mean": "n. 温室",
+  "eg": "Greenhouse gases trap heat in the atmosphere."
+ },
+ {
+  "cat": "env",
+  "word": "preserve",
+  "phon": "/prɪˈzɜːv/",
+  "mean": "v. 保护，保存",
+  "eg": "We must preserve historic buildings."
+ },
+ {
+  "cat": "tech",
+  "word": "cybersecurity",
+  "phon": "/ˌsaɪbəsɪˈkjʊərəti/",
+  "mean": "n. 网络安全",
+  "eg": "Companies invest heavily in cybersecurity."
+ },
+ {
+  "cat": "tech",
+  "word": "algorithm",
+  "phon": "/ˈælɡərɪðəm/",
+  "mean": "n. 算法",
+  "eg": "Algorithms decide what content we see online."
+ },
+ {
+  "cat": "tech",
+  "word": "manufacture",
+  "phon": "/ˌmænjuˈfæktʃə/",
+  "mean": "v. 制造",
+  "eg": "Robots now manufacture most car parts."
+ },
+ {
+  "cat": "tech",
+  "word": "portable",
+  "phon": "/ˈpɔːtəbl/",
+  "mean": "adj. 便携的",
+  "eg": "Portable devices let people work anywhere."
+ },
+ {
+  "cat": "tech",
+  "word": "upgrade",
+  "phon": "/ˌʌpˈɡreɪd/",
+  "mean": "v./n. 升级",
+  "eg": "Users upgrade their phones every two years."
+ },
+ {
+  "cat": "tech",
+  "word": "addiction",
+  "phon": "/əˈdɪkʃn/",
+  "mean": "n. 上瘾",
+  "eg": "Smartphone addiction affects sleep quality."
+ },
+ {
+  "cat": "tech",
+  "word": "distraction",
+  "phon": "/dɪˈstrækʃn/",
+  "mean": "n. 使人分心的事物",
+  "eg": "Social media is a major distraction for students."
+ },
+ {
+  "cat": "tech",
+  "word": "interact",
+  "phon": "/ˌɪntərˈækt/",
+  "mean": "v. 互动",
+  "eg": "Children should interact face to face, not only online."
+ },
+ {
+  "cat": "soc",
+  "word": "infrastructure",
+  "phon": "/ˈɪnfrəstrʌktʃə/",
+  "mean": "n. 基础设施",
+  "eg": "Good infrastructure attracts investment."
+ },
+ {
+  "cat": "soc",
+  "word": "congestion",
+  "phon": "/kənˈdʒestʃən/",
+  "mean": "n. 拥堵",
+  "eg": "Traffic congestion wastes time and fuel."
+ },
+ {
+  "cat": "soc",
+  "word": "migration",
+  "phon": "/maɪˈɡreɪʃn/",
+  "mean": "n. 移民，迁移",
+  "eg": "Rural-to-urban migration is increasing."
+ },
+ {
+  "cat": "soc",
+  "word": "discrimination",
+  "phon": "/dɪˌskrɪmɪˈneɪʃn/",
+  "mean": "n. 歧视",
+  "eg": "Laws protect workers from discrimination."
+ },
+ {
+  "cat": "soc",
+  "word": "volunteer",
+  "phon": "/ˌvɒlənˈtɪə/",
+  "mean": "n./v. 志愿者；自愿做",
+  "eg": "Many young people volunteer in their communities."
+ },
+ {
+  "cat": "soc",
+  "word": "census",
+  "phon": "/ˈsensəs/",
+  "mean": "n. 人口普查",
+  "eg": "The census is carried out every ten years."
+ },
+ {
+  "cat": "soc",
+  "word": "household",
+  "phon": "/ˈhaʊshəʊld/",
+  "mean": "n. 家庭，住户",
+  "eg": "Average household size has fallen."
+ },
+ {
+  "cat": "soc",
+  "word": "globalisation",
+  "phon": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+  "mean": "n. 全球化",
+  "eg": "Globalisation connects markets and cultures."
+ },
+ {
+  "cat": "hea",
+  "word": "obesity",
+  "phon": "/əʊˈbiːsəti/",
+  "mean": "n. 肥胖",
+  "eg": "Childhood obesity is a growing concern."
+ },
+ {
+  "cat": "hea",
+  "word": "nutrition",
+  "phon": "/njuˈtrɪʃn/",
+  "mean": "n. 营养",
+  "eg": "Good nutrition is essential for children's growth."
+ },
+ {
+  "cat": "hea",
+  "word": "sedentary",
+  "phon": "/ˈsedntri/",
+  "mean": "adj. 久坐的",
+  "eg": "A sedentary lifestyle causes health problems."
+ },
+ {
+  "cat": "hea",
+  "word": "epidemic",
+  "phon": "/ˌepɪˈdemɪk/",
+  "mean": "n. 流行病",
+  "eg": "Obesity has become a global epidemic."
+ },
+ {
+  "cat": "hea",
+  "word": "mental health",
+  "phon": "/ˈmentl helθ/",
+  "mean": "n. 心理健康",
+  "eg": "Schools should pay attention to students' mental health."
+ },
+ {
+  "cat": "hea",
+  "word": "life expectancy",
+  "phon": "/laɪf ɪkˈspektənsi/",
+  "mean": "n. 预期寿命",
+  "eg": "Life expectancy has risen steadily."
+ },
+ {
+  "cat": "hea",
+  "word": "preventive",
+  "phon": "/prɪˈventɪv/",
+  "mean": "adj. 预防性的",
+  "eg": "Preventive care is cheaper than treatment."
+ },
+ {
+  "cat": "hea",
+  "word": "wellbeing",
+  "phon": "/ˌwelˈbiːɪŋ/",
+  "mean": "n. 幸福，健康",
+  "eg": "Exercise improves both health and wellbeing."
+ },
+ {
+  "cat": "hea",
+  "word": "diagnose",
+  "phon": "/ˈdaɪəɡnəʊz/",
+  "mean": "v. 诊断",
+  "eg": "AI can help doctors diagnose diseases earlier."
+ },
+ {
+  "cat": "hea",
+  "word": "insurance",
+  "phon": "/ɪnˈʃʊərəns/",
+  "mean": "n. 保险",
+  "eg": "Health insurance covers most medical costs."
+ },
+ {
+  "cat": "wrk",
+  "word": "salary",
+  "phon": "/ˈsæləri/",
+  "mean": "n. 薪水",
+  "eg": "A high salary is not the only motivation."
+ },
+ {
+  "cat": "wrk",
+  "word": "promotion",
+  "phon": "/prəˈməʊʃn/",
+  "mean": "n. 晋升",
+  "eg": "She earned a promotion after two years."
+ },
+ {
+  "cat": "wrk",
+  "word": "colleague",
+  "phon": "/ˈkɒliːɡ/",
+  "mean": "n. 同事",
+  "eg": "Friendly colleagues make work enjoyable."
+ },
+ {
+  "cat": "wrk",
+  "word": "workload",
+  "phon": "/ˈwɜːkləʊd/",
+  "mean": "n. 工作量",
+  "eg": "A heavy workload leads to burnout."
+ },
+ {
+  "cat": "wrk",
+  "word": "flexible",
+  "phon": "/ˈfleksəbl/",
+  "mean": "adj. 灵活的",
+  "eg": "Flexible working hours improve job satisfaction."
+ },
+ {
+  "cat": "wrk",
+  "word": "commute",
+  "phon": "/kəˈmjuːt/",
+  "mean": "n./v. 通勤",
+  "eg": "A long commute reduces quality of life."
+ },
+ {
+  "cat": "wrk",
+  "word": "recruit",
+  "phon": "/rɪˈkruːt/",
+  "mean": "v. 招聘",
+  "eg": "Companies recruit graduates from top universities."
+ },
+ {
+  "cat": "wrk",
+  "word": "resign",
+  "phon": "/rɪˈzaɪn/",
+  "mean": "v. 辞职",
+  "eg": "He resigned to start his own business."
+ },
+ {
+  "cat": "wrk",
+  "word": "teamwork",
+  "phon": "/ˈtiːmwɜːk/",
+  "mean": "n. 团队合作",
+  "eg": "Teamwork is valued more than individual talent."
+ },
+ {
+  "cat": "wrk",
+  "word": "productivity",
+  "phon": "/ˌprɒdʌkˈtɪvəti/",
+  "mean": "n. 生产力",
+  "eg": "Short breaks can actually raise productivity."
+ },
+ {
+  "cat": "wrk",
+  "word": "qualification",
+  "phon": "/ˌkwɒlɪfɪˈkeɪʃn/",
+  "mean": "n. 资格，文凭",
+  "eg": "Experience sometimes matters more than qualifications."
+ },
+ {
+  "cat": "wrk",
+  "word": "entrepreneur",
+  "phon": "/ˌɒntrəprəˈnɜː/",
+  "mean": "n. 企业家",
+  "eg": "Young entrepreneurs are changing the economy."
+ },
+ {
+  "cat": "aca",
+  "word": "substantial",
+  "phon": "/səbˈstænʃl/",
+  "mean": "adj. 大量的",
+  "eg": "There was a substantial rise in exports."
+ },
+ {
+  "cat": "aca",
+  "word": "gradual",
+  "phon": "/ˈɡrædʒuəl/",
+  "mean": "adj. 逐渐的",
+  "eg": "The chart shows a gradual decline in smoking."
+ },
+ {
+  "cat": "aca",
+  "word": "peak",
+  "phon": "/piːk/",
+  "mean": "v./n. 达到顶峰；峰值",
+  "eg": "Sales peaked at 2 million in July."
+ },
+ {
+  "cat": "aca",
+  "word": "plummet",
+  "phon": "/ˈplʌmɪt/",
+  "mean": "v. 暴跌",
+  "eg": "Prices plummeted during the crisis."
+ },
+ {
+  "cat": "aca",
+  "word": "surge",
+  "phon": "/sɜːdʒ/",
+  "mean": "v./n. 激增",
+  "eg": "Online orders surged during the holiday."
+ },
+ {
+  "cat": "aca",
+  "word": "stable",
+  "phon": "/ˈsteɪbl/",
+  "mean": "adj. 稳定的",
+  "eg": "The rate remained stable for a decade."
+ },
+ {
+  "cat": "aca",
+  "word": "respectively",
+  "phon": "/rɪˈspektɪvli/",
+  "mean": "adv. 分别地",
+  "eg": "The figures were 20% and 35% respectively."
+ },
+ {
+  "cat": "aca",
+  "word": "whereas",
+  "phon": "/ˌweərˈæz/",
+  "mean": "conj. 然而（对比）",
+  "eg": "Men preferred driving, whereas women preferred walking."
+ },
+ {
+  "cat": "aca",
+  "word": "attribute",
+  "phon": "/əˈtrɪbjuːt/",
+  "mean": "v. 归因于（to）",
+  "eg": "Experts attribute the change to new technology."
+ },
+ {
+  "cat": "aca",
+  "word": "controversial",
+  "phon": "/ˌkɒntrəˈvɜːʃl/",
+  "mean": "adj. 有争议的",
+  "eg": "Animal testing remains a controversial issue."
+ },
+ {
+  "cat": "aca",
+  "word": "inevitable",
+  "phon": "/ɪnˈevɪtəbl/",
+  "mean": "adj. 不可避免的",
+  "eg": "Change is inevitable in a modern economy."
+ },
+ {
+  "cat": "aca",
+  "word": "phenomenon",
+  "phon": "/fəˈnɒmɪnən/",
+  "mean": "n. 现象",
+  "eg": "Urban loneliness is a recent phenomenon."
+ },
+ {
+  "cat": "aca",
+  "word": "perspective",
+  "phon": "/pəˈspektɪv/",
+  "mean": "n. 视角",
+  "eg": "We should consider the issue from several perspectives."
+ },
+ {
+  "cat": "aca",
+  "word": "implement",
+  "phon": "/ˈɪmplɪment/",
+  "mean": "v. 实施",
+  "eg": "The government implemented stricter rules."
+ },
+ {
+  "cat": "aca",
+  "word": "prohibit",
+  "phon": "/prəˈhɪbɪt/",
+  "mean": "v. 禁止",
+  "eg": "Smoking is prohibited in public buildings."
+ },
+ {
+  "cat": "aca",
+  "word": "subsidise",
+  "phon": "/ˈsʌbsɪdaɪz/",
+  "mean": "v. 补贴",
+  "eg": "Governments should subsidise public transport."
+ },
+ {
+  "cat": "aca",
+  "word": "allocate",
+  "phon": "/ˈæləkeɪt/",
+  "mean": "v. 分配",
+  "eg": "More funds should be allocated to education."
+ },
+ {
+  "cat": "aca",
+  "word": "derive",
+  "phon": "/dɪˈraɪv/",
+  "mean": "v. 获得，源自",
+  "eg": "Children derive great pleasure from games."
+ },
+ {
+  "cat": "aca",
+  "word": "enhance",
+  "phon": "/ɪnˈhɑːns/",
+  "mean": "v. 增强",
+  "eg": "Travel can enhance cultural understanding."
+ },
+ {
+  "cat": "aca",
+  "word": "hinder",
+  "phon": "/ˈhɪndə/",
+  "mean": "v. 阻碍",
+  "eg": "Poor facilities hinder learning."
+ },
+ {
+  "cat": "aca",
+  "word": "facilitate",
+  "phon": "/fəˈsɪlɪteɪt/",
+  "mean": "v. 促进",
+  "eg": "The internet facilitates communication."
+ },
+ {
+  "cat": "aca",
+  "word": "compensate",
+  "phon": "/ˈkɒmpenseɪt/",
+  "mean": "v. 弥补，补偿",
+  "eg": "Nothing can compensate for lost time with family."
+ },
+ {
+  "cat": "aca",
+  "word": "criteria",
+  "phon": "/kraɪˈtɪəriə/",
+  "mean": "n. 标准（复数）",
+  "eg": "Universities use several criteria to select students."
+ },
+ {
+  "cat": "aca",
+  "word": "incentive",
+  "phon": "/ɪnˈsentɪv/",
+  "mean": "n. 激励",
+  "eg": "Tax cuts give companies an incentive to invest."
+ },
+ {
+  "cat": "aca",
+  "word": "constraint",
+  "phon": "/kənˈstreɪnt/",
+  "mean": "n. 限制",
+  "eg": "Time constraints affected the quality of the work."
+ }
+]

@@ -1,0 +1,431 @@
+[
+ {
+  "q": "Choose the word closest in meaning to 'significant':",
+  "opts": [
+   "unimportant",
+   "considerable",
+   "occasional",
+   "temporary"
+  ],
+  "answer": 1,
+  "explain": "significant ≈ considerable 显著的"
+ },
+ {
+  "q": "The number of visitors ___ sharply between 2010 and 2015.",
+  "opts": [
+   "rise",
+   "rose",
+   "has risen",
+   "rising"
+  ],
+  "answer": 1,
+  "explain": "过去时间段用过去时 rose"
+ },
+ {
+  "q": "Air pollution is one of the major ___ facing big cities.",
+  "opts": [
+   "challenges",
+   "challenge",
+   "challenging",
+   "challenged"
+  ],
+  "answer": 0,
+  "explain": "one of + 复数名词"
+ },
+ {
+  "q": "'The advantages outweigh the disadvantages' means:",
+  "opts": [
+   "利大于弊",
+   "弊大于利",
+   "利弊相当",
+   "没有好处"
+  ],
+  "answer": 0,
+  "explain": "outweigh = 比……更重要"
+ },
+ {
+  "q": "___ the high cost, many families choose private education.",
+  "opts": [
+   "Because",
+   "Despite",
+   "Although",
+   "However"
+  ],
+  "answer": 1,
+  "explain": "Despite + 名词短语"
+ },
+ {
+  "q": "Which sentence is grammatically correct?",
+  "opts": [
+   "He suggested to go home.",
+   "He suggested going home.",
+   "He suggested go home.",
+   "He suggested went home."
+  ],
+  "answer": 1,
+  "explain": "suggest + doing"
+ },
+ {
+  "q": "A 'sustainable' policy is one that:",
+  "opts": [
+   "costs a lot",
+   "can continue long-term without harm",
+   "changes frequently",
+   "is very strict"
+  ],
+  "answer": 1,
+  "explain": "可持续 = 能长期维持"
+ },
+ {
+  "q": "The chart ___ the percentage of energy from renewable sources.",
+  "opts": [
+   "says",
+   "writes",
+   "illustrates",
+   "speaks"
+  ],
+  "answer": 2,
+  "explain": "图表题动词用 illustrates/shows"
+ },
+ {
+  "q": "By 2030, the city's population ___ to 5 million.",
+  "opts": [
+   "grew",
+   "will have grown",
+   "has grown",
+   "grows"
+  ],
+  "answer": 1,
+  "explain": "by + 将来时间 → 将来完成时"
+ },
+ {
+  "q": "'Nevertheless' is closest in meaning to:",
+  "opts": [
+   "therefore",
+   "however",
+   "furthermore",
+   "meanwhile"
+  ],
+  "answer": 1,
+  "explain": "nevertheless ≈ however 然而"
+ },
+ {
+  "q": "Students who take a gap year often become more ___.",
+  "opts": [
+   "independence",
+   "independent",
+   "independently",
+   "depend"
+  ],
+  "answer": 1,
+  "explain": "become + 形容词"
+ },
+ {
+  "q": "Which is a good Overall statement for Task 1?",
+  "opts": [
+   "The data is 25% in 2010.",
+   "Overall, car use increased while cycling declined.",
+   "I think cars are bad.",
+   "There are many numbers in the chart."
+  ],
+  "answer": 1,
+  "explain": "Overall 段概括趋势，不写具体数字"
+ },
+ {
+  "q": "'Acquire a skill' means to ___ a skill.",
+  "opts": [
+   "forget",
+   "lose",
+   "gain",
+   "teach"
+  ],
+  "answer": 2,
+  "explain": "acquire = gain 获得"
+ },
+ {
+  "q": "Crime rates tend to fall when youth unemployment ___.",
+  "opts": [
+   "decreases",
+   "decreasing",
+   "to decrease",
+   "decreased"
+  ],
+  "answer": 0,
+  "explain": "when 引导一般现在时从句"
+ },
+ {
+  "q": "In IELTS Listening, answers must be spelled correctly. This means spelling errors ___.",
+  "opts": [
+   "lose marks",
+   "gain marks",
+   "don't matter",
+   "are acceptable"
+  ],
+  "answer": 0,
+  "explain": "听力拼写错误不得分"
+ },
+ {
+  "q": "If the chart shows data for 1990, you should write: 'In 1990, the figure ___ 20%.'",
+  "opts": [
+   "is",
+   "was",
+   "has been",
+   "will be"
+  ],
+  "answer": 1,
+  "explain": "过去年份用过去时"
+ },
+ {
+  "q": "'A sedentary lifestyle' refers to a lifestyle with ___.",
+  "opts": [
+   "lots of travel",
+   "little physical activity",
+   "healthy food",
+   "outdoor work"
+  ],
+  "answer": 1,
+  "explain": "sedentary = 久坐少动的"
+ },
+ {
+  "q": "Neither the teacher nor the students ___ happy with the result.",
+  "opts": [
+   "was",
+   "were",
+   "is",
+   "be"
+  ],
+  "answer": 1,
+  "explain": "就近原则，students 复数 → were"
+ },
+ {
+  "q": "Choose the best academic synonym for 'get worse':",
+  "opts": [
+   "deteriorate",
+   "decorate",
+   "dedicate",
+   "demonstrate"
+  ],
+  "answer": 0,
+  "explain": "deteriorate = 恶化"
+ },
+ {
+  "q": "The government should ___ stricter environmental laws.",
+  "opts": [
+   "implement",
+   "compliment",
+   "experiment",
+   "instrument"
+  ],
+  "answer": 0,
+  "explain": "implement laws/policies 实施"
+ },
+ {
+  "q": "'The figures were 30% and 45% ___' — fill the blank:",
+  "opts": [
+   "respectfully",
+   "respectively",
+   "respectable",
+   "respective"
+  ],
+  "answer": 1,
+  "explain": "respectively = 分别地"
+ },
+ {
+  "q": "I look forward to ___ from you.",
+  "opts": [
+   "hear",
+   "hearing",
+   "heard",
+   "be heard"
+  ],
+  "answer": 1,
+  "explain": "look forward to + doing"
+ },
+ {
+  "q": "Which word means 'impossible to avoid'?",
+  "opts": [
+   "incredible",
+   "inevitable",
+   "invisible",
+   "invaluable"
+  ],
+  "answer": 1,
+  "explain": "inevitable 不可避免的"
+ },
+ {
+  "q": "Hardly ___ the exam room when the bell rang.",
+  "opts": [
+   "he had entered",
+   "had he entered",
+   "he entered",
+   "did he entered"
+  ],
+  "answer": 1,
+  "explain": "Hardly 开头要倒装：had he entered"
+ },
+ {
+  "q": "'Subsidise public transport' means the government ___ it.",
+  "opts": [
+   "bans",
+   "taxes",
+   "helps pay for",
+   "privatises"
+  ],
+  "answer": 2,
+  "explain": "subsidise = 补贴"
+ },
+ {
+  "q": "The percentage of cyclists ___ since 2015.",
+  "opts": [
+   "increased",
+   "has increased",
+   "increases",
+   "increasing"
+  ],
+  "answer": 1,
+  "explain": "since + 现在完成时"
+ },
+ {
+  "q": "In T/F/NG questions, if the passage says nothing about the statement, the answer is ___.",
+  "opts": [
+   "TRUE",
+   "FALSE",
+   "NOT GIVEN",
+   "either"
+  ],
+  "answer": 2,
+  "explain": "未提及 = NOT GIVEN"
+ },
+ {
+  "q": "Choose the correct sentence:",
+  "opts": [
+   "Despite of the rain, we went out.",
+   "Although the rain, we went out.",
+   "Despite the rain, we went out.",
+   "Even the rain, we went out."
+  ],
+  "answer": 2,
+  "explain": "despite 后直接接名词，无 of"
+ },
+ {
+  "q": "A 'controversial' topic is one that ___.",
+  "opts": [
+   "everyone agrees on",
+   "people strongly disagree about",
+   "is boring",
+   "is easy"
+  ],
+  "answer": 1,
+  "explain": "controversial 有争议的"
+ },
+ {
+  "q": "Crime ___ by 15% after CCTV cameras were installed.",
+  "opts": [
+   "fell",
+   "fall",
+   "fallen",
+   "falls"
+  ],
+  "answer": 0,
+  "explain": "过去事件 → fell"
+ },
+ {
+  "q": "'Outweigh' is used to say one thing is ___ another.",
+  "opts": [
+   "heavier than",
+   "more important than",
+   "earlier than",
+   "cheaper than"
+  ],
+  "answer": 1,
+  "explain": "利弊比较核心词"
+ },
+ {
+  "q": "Which is the best paraphrase of 'people who live in cities'?",
+  "opts": [
+   "urban residents",
+   "city villagers",
+   "town farmers",
+   "rural dwellers"
+  ],
+  "answer": 0,
+  "explain": "urban residents 城市居民"
+ },
+ {
+  "q": "More funds should be ___ to primary education.",
+  "opts": [
+   "allocated",
+   "located",
+   "relocated",
+   "dislocated"
+  ],
+  "answer": 0,
+  "explain": "allocate funds to 拨款"
+ },
+ {
+  "q": "If I ___ more time, I would study another language.",
+  "opts": [
+   "have",
+   "had",
+   "has",
+   "will have"
+  ],
+  "answer": 1,
+  "explain": "虚拟语气 If I had..., I would..."
+ },
+ {
+  "q": "'Life expectancy' means ___.",
+  "opts": [
+   "quality of life",
+   "how long people are expected to live",
+   "cost of living",
+   "life insurance"
+  ],
+  "answer": 1,
+  "explain": "预期寿命"
+ },
+ {
+  "q": "The new policy ___ to reduce traffic congestion.",
+  "opts": [
+   "aims",
+   "arms",
+   "claims",
+   "blames"
+  ],
+  "answer": 0,
+  "explain": "aim to do 旨在"
+ },
+ {
+  "q": "Choose the word closest in meaning to 'hinder':",
+  "opts": [
+   "help",
+   "obstruct",
+   "attract",
+   "praise"
+  ],
+  "answer": 1,
+  "explain": "hinder = obstruct 阻碍"
+ },
+ {
+  "q": "___ working from home saves time, it can feel isolating.",
+  "opts": [
+   "Despite",
+   "Because",
+   "While",
+   "So"
+  ],
+  "answer": 2,
+  "explain": "While 引导让步对比"
+ },
+ {
+  "q": "By the time she was 25, she ___ three companies.",
+  "opts": [
+   "founded",
+   "had founded",
+   "has founded",
+   "founds"
+  ],
+  "answer": 1,
+  "explain": "by the time + 过去 → 过去完成时"
+ }
+]

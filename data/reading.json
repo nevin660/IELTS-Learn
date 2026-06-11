@@ -1,0 +1,46 @@
+{
+ "title": "The Rise of Remote Work",
+ "timeTip": "建议用时 18 分钟",
+ "paragraphs": [
+  {"label": "A", "text": "Until recently, the daily commute was an unavoidable part of working life. However, the rapid development of digital technology, combined with changing attitudes towards work-life balance, has made remote work a realistic option for millions of employees worldwide. What was once a rare privilege has, in many industries, become standard practice."},
+  {"label": "B", "text": "Supporters of remote work point to several clear advantages. Employees save both time and money by avoiding travel, and many report higher levels of concentration when working away from noisy offices. A 2023 survey of European companies found that 62 per cent of managers believed productivity had either stayed the same or improved after their teams began working from home. Furthermore, companies can reduce spending on office space and recruit talented staff from anywhere in the world, rather than being limited to one city."},
+  {"label": "C", "text": "Nevertheless, the picture is not entirely positive. Critics argue that remote work weakens the social bonds between colleagues. Informal conversations — the quick chat by the coffee machine — often produce creative ideas, and these moments are difficult to recreate online. Some employees, particularly those new to a company, feel isolated and struggle to learn from experienced co-workers. There are also concerns that working from home blurs the boundary between professional and private life, leading some staff to work longer hours than they would in an office."},
+  {"label": "D", "text": "In response, many organisations have adopted a 'hybrid' model, in which staff divide their week between home and the workplace. This approach attempts to combine the flexibility of remote work with the collaboration of office life. Although the long-term effects remain uncertain, most experts agree that the traditional five-day office week is unlikely to return for the majority of desk-based workers."}
+ ],
+ "tfng": {
+  "title": "Questions 1–4 · 判断题 (TRUE / FALSE / NOT GIVEN)",
+  "items": [
+   {"q": "1. Remote work used to be uncommon before digital technology developed.", "ans": "TRUE"},
+   {"q": "2. Most managers in the 2023 survey said productivity fell after staff worked from home.", "ans": "FALSE"},
+   {"q": "3. Younger employees are more likely to prefer the hybrid model.", "ans": "NOT GIVEN"},
+   {"q": "4. Some remote workers end up working more hours than office workers.", "ans": "TRUE"}
+  ]
+ },
+ "match": {
+  "title": "Questions 5–7 · 段落信息配对（写段落字母 A–D）",
+  "items": [
+   {"q": "5. a description of a compromise between two ways of working", "ans": "D"},
+   {"q": "6. examples of financial benefits for both workers and employers", "ans": "B"},
+   {"q": "7. a problem faced especially by recently hired staff", "ans": "C"}
+  ]
+ },
+ "mcq": {
+  "title": "Question 8 · 选择题",
+  "q": "8. What is the writer's overall conclusion about office work?",
+  "options": [
+   "Everyone will eventually return to the office full-time.",
+   "Remote work will completely replace offices.",
+   "The traditional office week will probably not come back for most desk workers.",
+   "Hybrid work has been proven to be the best model."
+  ],
+  "answer": 2
+ },
+ "analysis": [
+  {"no": "1", "ans": "TRUE", "note": "A段 \"What was once a rare privilege\" = used to be uncommon"},
+  {"no": "2", "ans": "FALSE", "note": "B段 62% 认为效率持平或提升，与\"下降\"矛盾"},
+  {"no": "3", "ans": "NOT GIVEN", "note": "原文未提及年轻员工的偏好"},
+  {"no": "4", "ans": "TRUE", "note": "C段 \"leading some staff to work longer hours\""},
+  {"no": "5–7", "ans": "D / B / C", "note": "D段 hybrid=compromise；B段省钱；C段 new to a company"},
+  {"no": "8", "ans": "C", "note": "D段末句 \"unlikely to return\""}
+ ]
+}
